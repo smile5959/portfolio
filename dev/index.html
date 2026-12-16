@@ -115,10 +115,10 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
   <h1><span class="ln">화면부터 API, DB, 배포와 운영까지</span><br><span class="ln grad">직접 개발해 온 풀스택 개발자</span></h1>
   <p class="lead">React로 화면을, Spring Boot로 API와 권한을, PostgreSQL·MySQL로 데이터를 설계하고, AWS에 직접 배포해 운영합니다. 혼자 만든 서비스 두 개를 지금도 운영하며, 장애가 나면 로그와 재현으로 원인을 찾아 고쳐 왔습니다.</p>
   <div class="stats">
-    <div class="stat"><div class="n"><span class="cnt" data-to="217">217</span>명</div><div class="t">JOYHILL 등록 계정 · 1인 개발·운영 중</div></div>
+    <div class="stat"><div class="n"><span class="cnt" data-to="217">217</span>개</div><div class="t">JOYHILL 등록 계정 · 1인 개발·운영 중</div></div>
     <div class="stat"><div class="n"><span class="cnt" data-to="956">956</span>회</div><div class="t">QTPot 누적 인증 · 1인 개발·운영 중</div></div>
-    <div class="stat"><div class="n"><span class="cnt" data-to="273">273</span>개</div><div class="t">전교인 앱 테스트 · 실제 PostgreSQL 위에서 실행</div></div>
-    <div class="stat"><div class="n"><span class="cnt" data-to="7">7</span>개</div><div class="t">2026년에 진행한 프로젝트</div></div>
+    <div class="stat"><div class="n"><span class="cnt" data-to="270">270</span>개+</div><div class="t">전교인 앱 테스트 · 실제 PostgreSQL 위에서 실행</div></div>
+    <div class="stat"><div class="n"><span class="cnt" data-to="9">9</span>개</div><div class="t">2026년에 진행한 프로젝트</div></div>
   </div>
   <p style="margin-top:26px;color:var(--ink2);font-size:15px">김환희 · 서경대학교 소프트웨어학과 (2027.02 졸업예정) · SQLD · 바로 입사 가능</p>
 </div></header>
@@ -134,19 +134,21 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>GCP Cloud Run ×3, Cloud SQL, Secret Manager, GitHub Actions</td><td>백엔드·AI·인프라 (2인 팀, 50:50)</td></tr>
     <tr><td class="k">SyncAI</td><td>Next.js</td><td>FastAPI, MCP, Composio</td><td>PostgreSQL, Alembic</td><td>Docker, Fly.io</td><td>1인 전부 · 배포, 미출시</td></tr>
     <tr><td class="k">FireSpot</td><td>React (79커밋)</td><td>인프라·CI/CD (21커밋)</td><td>PostgreSQL, Redis(팀)</td><td>CI/CD</td><td>프런트엔드 전담 (4인 팀)</td></tr>
+    <tr><td class="k">학사 AI 에이전트</td><td>— (팀원)</td><td>FastAPI, 규칙 엔진, pytest</td><td>— (Mock 데이터)</td><td>—</td><td>백엔드 규칙 엔진 (4인 팀)</td></tr>
+    <tr><td class="k">maru (IoT)</td><td>Next.js</td><td>MQTT 브로커(Node.js) · ESP32(Arduino)</td><td>—</td><td>AWS EC2, GitHub Actions</td><td>1인 전부 · 3일</td></tr>
   </table></div>
 </div></section>
 
 <section id="joyhill" class="alt"><div class="wrap">
   <h2><small>대표 프로젝트 ① · 1인 풀스택 · 2026.03 ~ 운영 중</small>JOYHILL — 교회 청년부 출석·커뮤니티 웹앱</h2>
-  <p class="sub">앱시트와 구글시트 스크립트로 관리하던 출석에서 동기화 오류가 반복돼, 자체 DB 기반 웹 서비스로 옮겼습니다. 화면 설계부터 API·DB·배포·운영까지 혼자 했습니다.</p>
+  <p class="sub">앱시트에서 출석을 체크하면 스크립트가 구글시트로 반영하는 데 너무 오래 걸렸고, 반영 중간에 나가면 저장이 안 되거나 이상한 값이 저장되기도 했습니다. 그래서 자체 DB 기반 웹 서비스로 옮겼습니다. 화면 설계부터 API·DB·배포·운영까지 혼자 했습니다. 첫 커밋 2주 만에 실제 출석 데이터로 운영을 시작했고, 지금까지 업데이트를 33회 배포했습니다. 운영하면서 예배 유튜브 라이브 링크를 손으로 올리던 일(주 13회)도 자동 등록으로 바꿨습니다.</p>
   <div class="flow">
     <div class="node">React SPA<br><small>Vite · Tailwind</small></div><span class="arr">→</span>
     <div class="node">nginx<br><small>EC2</small></div><span class="arr">→</span>
-    <div class="node hl">Spring Boot API<br><small>컨트롤러 14개 · 엔티티 23개</small></div><span class="arr">→</span>
+    <div class="node hl">Spring Boot API<br><small>컨트롤러 18개 · 엔티티 31개</small></div><span class="arr">→</span>
     <div class="node">PostgreSQL</div><span class="arr">+</span>
     <div class="node">S3<br><small>사진 · DB 백업</small></div><span class="arr">+</span>
-    <div class="node">Google Sheets API<br><small>매일 자동 백업</small></div>
+    <div class="node">Google Sheets API<br><small>정기 자동 백업</small></div>
   </div>
   <div class="grid2">
     <div class="card"><h4>구현한 것</h4><ul>
@@ -154,13 +156,13 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
       <li>출석·조직(마을/팸)·공지·기도제목·새가족·설교노트 도메인</li>
       <li>로그인 무차별 대입 방지: Bucket4j로 IP당 1분 10회 제한 필터</li>
       <li>S3 사진 업로드와 썸네일 생성(Thumbnailator)</li>
-      <li>DB → 구글시트 단방향 백업: 서비스 계정, 매일 새벽 자동 + 관리자 수동 실행, 성공 시에만 마지막 백업 시각 기록</li>
+      <li>DB → 구글시트 단방향 백업: 서비스 계정, 정기 자동 + 관리자 수동 실행, 성공 시에만 마지막 백업 시각 기록</li>
     </ul></div>
     <div class="card"><h4>배포와 운영</h4><ul>
       <li><code>main</code> 머지 → GitHub Actions → SSH로 EC2 재배포</li>
       <li>로그 확인, 디스크·메모리 점검, 백엔드 재시작, nginx 업로드 한도 설정, 시크릿 교체 같은 서버 작업을 GitHub Actions 워크플로로 만들어 버튼 한 번으로 실행</li>
       <li>DB 백업을 서버 디스크와 S3 비공개 버킷에 이중으로 보관</li>
-      <li>FE·BE 커밋 331개, 머지 PR 52개</li>
+      <li>FE·BE 커밋 500개 이상(전부 본인)</li>
     </ul></div>
   </div>
   <div class="grid3">
@@ -176,10 +178,10 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 
   <div class="card ts"><h4>자동 로그인이 예고 없이 풀리는 문제 <span class="tag">JOYHILL · 인증</span></h4>
     <div class="row"><b>증상</b><span>로그인 유지를 켜 둔 사용자가 가끔, 규칙 없이 로그아웃됐습니다. 사용자 입장에서는 단순한 로그인 오류였고, 매번 재현되지도 않았습니다.</span></div>
-    <div class="row"><b>추적</b><span>로그인 → 토큰 만료 → 갱신 요청 → 새 토큰 저장까지 인증 흐름을 단계별로 따라갔습니다. 서버는 갱신할 때마다 새 리프레시 토큰을 발급하는데, 브라우저에 남은 토큰이 가끔 이전 값으로 되돌아가 있었습니다.</span></div>
-    <div class="row"><b>원인</b><span>토큰 갱신 코드가 화면마다 약 20곳에 복사돼 있었고, 서로 다른 시점에 실행되면서 인증 상태 동기화 로직이 새로 받은 토큰을 오래된 토큰으로 덮어쓰고 있었습니다.</span></div>
-    <div class="row fix"><b>해결</b><span>흩어진 갱신 로직을 <code>session.js</code> 한 모듈로 통합해 토큰을 읽고 쓰는 경로를 하나로 만들었습니다(v0.2.1). 이후 인증 관련 코드는 이 모듈만 거치도록 규칙을 정했습니다.</span></div>
-    <div class="row"><b>배운 점</b><span>같은 코드를 여러 곳에 두면 버그도 여러 곳에서 다른 모습으로 나타납니다. 증상을 보고 추측하기보다 실행 흐름을 따라가 원인을 검증하는 습관이 이때 생겼습니다.</span></div>
+    <div class="row"><b>추적</b><span>문제를 제기하고 Claude Code에 로그인 → 토큰 만료 → 갱신 요청 → 새 토큰 저장까지 인증 흐름을 따라 재현하게 했습니다. 서버는 갱신할 때마다 새 리프레시 토큰을 발급하는데, 브라우저에 남은 토큰이 가끔 이전 값으로 되돌아가 있었습니다.</span></div>
+    <div class="row"><b>원인</b><span>토큰을 갱신한 직후, 인증 상태(AuthContext)를 저장하는 effect가 state에 남아 있던 옛 토큰으로 새 토큰을 덮어쓰고 있었습니다.</span></div>
+    <div class="row fix"><b>해결</b><span>보안과 사용성 어느 쪽에도 문제가 없어야 한다는 기준을 제가 정했고, 고친 코드와 「동시에 들어온 401 응답 3건에 갱신 요청 1건」이라는 테스트 결과를 확인한 뒤 반영했습니다. 화면마다 약 20곳에 복사돼 있던 갱신 코드도 이때 <code>session.js</code> 한 모듈로 모아 토큰을 읽고 쓰는 경로를 하나로 만들었습니다(v0.2.1).</span></div>
+    <div class="row"><b>배운 점</b><span>증상만 보고 고치지 않고, 재현으로 원인을 확인한 다음 기준을 정해 반영하는 순서를 이때부터 지키고 있습니다.</span></div>
   </div>
 
   <h3>그 밖에 해결한 문제</h3>
@@ -200,8 +202,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
   <p class="sub">청년부 앱을 본 장년층의 요청으로 시작한 별도 저장소의 신규 앱입니다. 운영 중인 청년부 앱은 그대로 두고 새로 만들고 있습니다.</p>
   <div class="grid3">
     <div class="card"><h4>권한 모델 재설계</h4>교구·부서까지 담기 위해 고정된 역할 등급을 없애고, 실제로 속한 조직 트리에서 권한이 나오도록 데이터 모델과 권한을 다시 설계했습니다. 사용자 회의에서 받은 답을 반영해 돌봄(care) 축도 추가했습니다.</div>
-    <div class="card"><h4>Flyway 마이그레이션</h4>프로젝트 시작부터 스키마 변경을 V1~V23 마이그레이션으로 관리합니다. V1은 기존 스키마 기준선이고, <code>baseline-on-migrate</code>로 기존 운영 DB에는 V2부터 적용되게 했습니다.</div>
-    <div class="card"><h4>테스트 273개</h4>테스트 실행 시 Flyway가 로컬 PostgreSQL 테스트 DB에 스키마를 먼저 만들고, 그 위에서 <code>@SpringBootTest</code> 등 테스트 273개가 돌아갑니다. 회의에서 정한 정책이 깨지지 않는지 검증합니다.</div>
+    <div class="card"><h4>Flyway 마이그레이션</h4>프로젝트 시작부터 스키마 변경을 V1~V29 마이그레이션으로 관리합니다. V1은 기존 스키마 기준선이고, <code>baseline-on-migrate</code>로 기존 운영 DB에는 V2부터 적용되게 했습니다.</div>
+    <div class="card"><h4>테스트 270개 이상</h4>테스트 실행 시 Flyway가 로컬 PostgreSQL 테스트 DB에 스키마를 먼저 만들고, 그 위에서 <code>@SpringBootTest</code> 등 테스트 270개 이상이 돌아갑니다. 회의에서 정한 정책이 깨지지 않는지 검증합니다.</div>
   </div>
 </div></section>
 
@@ -244,8 +246,10 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 </div></section>
 
 <section id="etc"><div class="wrap">
-  <h2><small>그 외 프로젝트</small>SyncAI · FireSpot · Readle</h2>
+  <h2><small>그 외 프로젝트</small>학사 AI 에이전트 · maru · SyncAI · FireSpot · Readle</h2>
   <div class="grid3">
+    <div class="card"><h4>학사 AI 에이전트 <span class="tag">4인 팀 · 2026.11~12</span></h4>NLP 수업 팀 프로젝트. GPT는 어떤 기능을 부를지만 고르고, 자격 판정은 규칙 엔진이 하며, DB를 바꾸는 신청은 사용자가 승인한 뒤에 실행됩니다. 저는 백엔드 규칙 엔진을 맡아 장학금 16종·휴복학·열람실의 자격 판정과 신청·취소를 Claude Code로 구현했고, 판정 규칙과 테스트 케이스는 직접 정해 기능마다 통합 테스트로 확인했습니다(PR 10개). <a href="https://github.com/NLP-01/campus-ai-agent" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="card"><h4>maru · IoT <span class="tag">1인 · 2026.03 (3일)</span></h4>학교에서 배우지 않은 IoT를 해 보려고, 웹 버튼으로 실제 조명(LED) 2개를 켜고 끄고 밝기를 조절하는 시스템을 만들었습니다. Claude Code와 함께 부품과 회로를 정하고 ESP32·LED·저항을 브레드보드에 직접 조립했습니다. AWS EC2에 MQTT 브로커를 띄워 웹 → 브로커 → ESP32로 명령을 보내고, 기기가 실제로 바뀐 뒤 보내는 상태 값으로 화면을 맞췄습니다.</div>
     <div class="card"><h4>SyncAI <span class="tag">1인 · 2026.05~10</span></h4>계획(Supervisor)과 실행(Worker) 에이전트를 나눈 AI 협업 도구. MCP로 서버와 로컬 PC를 연결해 채팅 명령으로 로컬 파일을 수정하고, 민감한 작업은 사용자 승인을 거치게 했습니다. 커밋 321개, Fly.io 배포까지 했지만 시장 출시와 사용자 확보는 하지 못했습니다.</div>
     <div class="card"><h4>FireSpot <span class="tag">4인 팀 · 2026.03~04</span></h4>프런트엔드 전담(79커밋): 카카오맵 연동, 카테고리 필터, 반응형, 구글·카카오 소셜 로그인과 JWT 자동 로그인. 백엔드 CI/CD·CORS 설정(21커밋). 핵심 알고리즘은 팀원이 설계했습니다.</div>
     <div class="card"><h4>Readle <span class="tag">6인 팀 PO · 대상</span></h4>교내 해커톤(2026 SKTHON·GovTech) 대상. 학생 문해력 학습 서비스를 기획하고 문제정의·사업모델·발표를 맡았습니다. 개발 직무에서는 요구사항을 정리하고 설명하는 역량의 근거입니다.</div>
@@ -254,10 +258,10 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 
 <section id="ai" class="alt"><div class="wrap">
   <h2><small>일하는 방식</small>AI 코딩 도구를 쓰는 방법</h2>
-  <p class="sub">Claude Code를 개발 파트너로 적극적으로 씁니다. 대신 결과를 그대로 받지 않습니다.</p>
+  <p class="sub">AI에게 맡길 일과 제가 확인할 일을 먼저 나눕니다. 되돌리기 어려운 설계 결정과 결과 검증은 제가 맡고, 코드 작성은 Claude Code와 함께 합니다.</p>
   <div class="grid3">
     <div class="card"><h4>설계는 제가 정합니다</h4>권한 모델, 데이터 구조, 배포 방식처럼 되돌리기 어려운 결정은 직접 정하고 이유를 남깁니다.</div>
-    <div class="card"><h4>검증은 테스트와 실제 동작으로</h4>생성된 코드는 테스트(전교인 앱 273개)와 로컬·운영 환경에서 실제로 돌려 보고 확인합니다.</div>
+    <div class="card"><h4>검증은 테스트와 실제 동작으로</h4>생성된 코드는 테스트(전교인 앱 270개 이상)와 로컬·운영 환경에서 실제로 돌려 보고 확인합니다.</div>
     <div class="card"><h4>문서로 남깁니다</h4>장애 원인과 운영 절차를 저장소 문서에 남겨, 같은 문제를 다시 겪지 않게 합니다.</div>
   </div>
 </div></section>
@@ -270,7 +274,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <div class="card"><h4>FastAPI · GCP</h4>CAPD에서 FastAPI와 GCP Cloud Run으로 10주 안에 서비스 3개를 배포했습니다.</div>
     <div class="card"><h4>MCP · 에이전트</h4>SyncAI에서 멀티에이전트 구조와 MCP 연결을 직접 설계하고 배포까지 했습니다.</div>
   </div>
-  <p>전자정부 표준프레임워크, JSP·jQuery, Oracle은 아직 실무에 적용해 보지 못했습니다. Java/Spring, JavaScript, RDBMS로 서비스를 만든 경험을 바탕으로 같은 방식으로 익히겠습니다. SQLD를 취득했고(2026.03) 정보처리기사도 준비하겠습니다.</p>
 </div></section>
 
 <footer><div class="wrap">
