@@ -129,7 +129,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 <header class="hero"><div class="wrap">
   <div class="eyebrow">메드파크 · AI 업무시스템 담당(DX/AX) 지원 · 신입</div>
   <h1><span class="ln">AI에게 맡길 일과 사람이 확인할 일을 나눠,</span><br><span class="ln grad">현업이 오래 쓰는 시스템을 운영합니다</span></h1>
-  <p class="lead">교회 청년부 출석·조직 관리 웹 서비스 JOYHILL을 생성형 AI(Claude Code)로 만들어 2026년 3월부터 혼자 운영하고 있습니다. 코드는 AI가 쓰고, 저는 요구를 정리하고, 권한을 정하고, 결과를 검수하고, 백업·배포·운영을 맡습니다.</p>
+  <p class="lead">교회 청년부 출석·조직 관리 웹 서비스 JOYHILL을 생성형 AI(Claude Code)로 만들어 2026년 3월부터 혼자 운영하고 있습니다. 저는 요구를 정리하고, 권한을 정하고, 결과를 검수하고, 백업·배포·운영을 맡습니다. 코드는 AI가 씁니다.</p>
   <div class="stats">
     <div class="stat"><div class="n"><span class="cnt" data-to="217">217</span>개</div><div class="t">JOYHILL 등록 계정 (실사용자 수가 아니라 만든 계정 수)</div></div>
     <div class="stat"><div class="n"><span class="cnt" data-to="100">100</span>개</div><div class="t">GitHub PR 병합 · 2026.12.03 기준</div></div>
@@ -180,7 +180,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
       <b>개선</b><div><div class="who"><div class="me"><b>제가 한 일</b>사람마다 계정, 리더·마을장·교역자·관리자 역할별로 볼 화면과 할 일 결정. 결과 검수·배포</div><div><b>AI가 한 일</b>화면·API·DB 코드 작성, 테스트 작성</div></div></div>
       <b class="rs">성과</b><div><p>첫 커밋 2주 만에 실데이터로 열어 지금까지 운영 중입니다. 등록 계정 217개, 출석은 DB에 바로 쌓입니다.</p></div>
       <b>확산</b><div><p>장년층에서 「우리도 쓰고 싶다」는 요청이 와서 교인 약 1,000명용 앱으로 넓히고 있습니다. 아직 출시 전이고, 시기는 교회가 정합니다. 누가 출석을 넣고 누가 연락처를 볼지는 교회가 정할 일이라, 질문을 문서로 만들어 2026년 9월 교회 회의를 직접 준비·진행했고 18건을 확정했습니다. 어르신 부서는 안에 반이 있어, 출석은 반 선생님이 넣고 담당 교역자는 통계만 보게 다시 짰습니다.</p>
-      <p>11월에는 운영을 교회 간사님께 넘기기로 하면서, SQL로만 하던 조직 만들기·직책 임명·관리자 지정을 관리자 화면 목록으로 정리했습니다.</p></div>
+</div>
     </div>
   </div>
   <div class="tbl"><table>
@@ -213,21 +213,23 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
       <b class="pb">문제</b><div><p>혼자 운영하는 서비스라 잘못 올라간 변경이나 조용히 실패한 백업을 알아챌 사람이 없었습니다. 연말 소그룹 개편을 적용하면 지난 주일 출석이 새 소그룹으로 옮겨질 수 있는 문제도 있었습니다.</p></div>
       <b>개선</b><div><div class="who"><div class="me"><b>제가 정한 것</b>병합은 제 승인 후에만 · 백업 성공 시에만 백업 시각 기록 · 개편 적용은 그해 마지막 주일(12/27) 지나서 · 적용 직전 자동 백업 · 적용 뒤 이전 날짜 출석 잠금</div><div><b>AI가 한 것</b>개편 적용 때 생길 문제를 코드에서 찾아 정리, 안전장치 구현·테스트</div></div></div>
       <b class="rs">성과</b><div><p>PR 100개 병합(2026.12.03 기준), 업데이트 소식 40번 공지(2026.08.26 ~ 12.03). DB는 서버와 S3에 이중 백업, 구글시트에는 매주 월요일 백업.</p></div>
-      <b>확산</b><div><p>결정과 그 이유를 저장소 문서에 남겨, 나중에 같은 논의를 다시 하지 않고 다음 작업이 같은 맥락에서 이어지게 했습니다.</p></div>
+      <b>확산</b><div><p>11월에는 운영을 교회 간사님께 넘기기로 하면서, SQL로만 하던 조직 만들기·직책 임명·관리자 지정을 관리자 화면으로 옮길 목록을 정리했습니다.</p></div>
     </div>
   </div>
 </div></section>
 
 <section id="incident" class="alt"><div class="wrap">
-  <h2><small>사례 3 · 장애 대응</small>자동 로그인이 가끔 풀리던 문제</h2>
+  <h2><small>사례 3 · 장애 대응</small>운영 중 찾은 오류 두 건, 원인까지 따라가 고쳤습니다</h2>
   <div class="card ts">
+    <h3 style="font-size:17px;margin:0 0 8px">자동 로그인이 가끔 풀림</h3>
     <div class="row"><b>발견</b><div>운영 중 자동 로그인이 가끔 풀리는 것을 보고 제가 문제를 제기했습니다.</div></div>
     <div class="row"><b>재현</b><div>AI 개발 도구에 원인을 재현하게 했습니다. 토큰을 새로 받은 직후, 앱 상태에 남아 있던 옛 토큰이 새 토큰을 덮어쓰고 있었습니다.</div></div>
     <div class="row"><b>기준</b><div>그다음 「보안과 사용성 모두 문제가 없어야 한다」는 기준을 제가 정했습니다.</div></div>
     <div class="row fix"><b>확인</b><div>인증 오류 3건이 동시에 나도 갱신 요청은 1건만 나가는 테스트 결과를 보고 반영했습니다. 여러 화면에 복사돼 있던 갱신 코드도 이때 한곳으로 모았습니다.</div></div>
   </div>
   <div class="card ts">
-    <div class="row"><b>발견</b><div>출석률이 100%를 넘는 값이 보였습니다(사용자 신고 전).</div></div>
+    <h3 style="font-size:17px;margin:0 0 8px">출석률이 100%를 넘게 나옴</h3>
+    <div class="row"><b>발견</b><div>사용자가 알리기 전에 출석률이 100%를 넘는 값을 먼저 발견했습니다.</div></div>
     <div class="row fix"><b>수정</b><div>계산 코드와 데이터를 따라가 같은 기간이 두 번 더해지던 원인을 찾아 고쳤습니다.</div></div>
   </div>
 </div></section>
@@ -246,7 +248,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <div class="pps">
       <b class="pb">문제</b><div><p>청년부는 해마다 소그룹(팸)을 새로 짭니다. 성별과 출석 정도를 고르게 나누는 일을 손으로 하면 오래 걸립니다.</p></div>
       <b>개선</b><div><div class="who"><div class="me"><b>제가 정한 것</b>AI 답은 개편안에만 넣고, 언제든 되돌릴 수 있게, 적용은 사람이 누르게</div><div><b>AI가 하는 것</b>성별·출석 구간·지금 소속을 보고 배정안 제안. 이름·전화번호는 받지 않음</div></div></div>
-      <b class="rs">결과</b><div><p>서버는 없는 사람·중복·리더 이동이 담긴 답을 버리고, 빠진 사람은 지금 자리에 둡니다. 시간이 얼마나 줄었는지는 재지 않았습니다.</p></div>
+      <b class="rs">결과</b><div><p>실제 팸 개편에 써 봤고 의도한 대로 작동했습니다. 서버는 없는 사람·중복·리더 이동이 담긴 답을 버리고, 빠진 사람은 지금 자리에 둡니다.</p></div>
     </div>
   </div>
 </div></section>
@@ -267,7 +269,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
       <b class="pb">문제</b><div><p>AI가 장학금 자격이나 휴학 가능 여부를 직접 판단하면, 그럴듯하지만 틀린 답이 그대로 신청으로 이어질 수 있습니다.</p></div>
       <b>개선 (제 몫)</b><div><p>팀에서 백엔드 규칙 엔진을 맡아 <b>장학금 16종 자격 판정</b>(한 건·여러 건), 일반휴학·재휴학·복학 자격 검사와 신청·취소, 열람실 좌석 발급·반납을 만들었습니다. 승인 게이트와 에이전트 엔진은 팀원이 맡았습니다.</p></div>
       <b class="rs">성과</b><div><p>맡은 기능마다 통합 테스트를 함께 작성했고, 팀 저장소에 모두 병합됐습니다. 데이터는 가상(Mock)이라 실제 사용자는 없습니다.</p></div>
-      <b>확산</b><div><p>공고의 문서 자동 읽기·항목 채우기 같은 AI 기능도 결과를 바로 저장하지 않고, 사람이 확인한 뒤 반영되게 만들겠습니다.</p></div>
     </div>
   </div>
 </div></section>
@@ -280,7 +281,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
       <b class="pb">문제</b><div><p>QT(묵상) 인증을 단체 대화방에 사진으로 올리면, 관리자가 누가 했는지 하나씩 세야 했습니다.</p></div>
       <b>개선</b><div><p>사용자는 앱에서 사진으로 인증하고, 관리자는 사람별·날짜별 인증 현황을 한 화면에서 봅니다.</p></div>
       <b class="rs">성과</b><div><p>가입 46명 중 32명이 인증해 누적 956회가 쌓였습니다.</p></div>
-      <b>확산</b><div><p>메드파크에서는 부서가 손으로 세거나 대화방으로 모으는 확인 업무를 찾아, 입력 화면 하나와 관리자 현황 화면 하나로 바꾸는 작은 프로그램부터 제안하겠습니다.</p></div>
     </div>
   </div>
   <div class="grid2 shots">
@@ -306,7 +306,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 </div></section>
 
 <footer><div class="wrap">
-  김환희 · <a href="mailto:rlaghskgml@gmail.com">rlaghskgml@gmail.com</a> · <a href="https://github.com/smile5959">github.com/smile5959</a> · 전체 포트폴리오 <a href="../">smile5959.github.io/portfolio</a><br>
+  김환희 · <a href="mailto:rlaghskgml@gmail.com">rlaghskgml@gmail.com</a> · <a href="https://github.com/smile5959">github.com/smile5959</a> · 전체 포트폴리오 <a href="../dev/">smile5959.github.io/portfolio/dev</a><br>
   화면 캡처의 이름·이메일은 예시 데이터입니다. 실제 교인 정보는 싣지 않았습니다.
 </div></footer>
 <div id="lb"><img alt=""></div>
