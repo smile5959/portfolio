@@ -131,7 +131,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <tr><td class="k">JOYHILL</td><td>React, Vite, Tailwind</td><td>Spring Boot, JPA, Spring Security(JWT)</td><td>PostgreSQL</td><td>EC2, S3, nginx, GitHub Actions</td><td>1인 전부 · 운영 중</td></tr>
     <tr><td class="k">JOYHILL 전교인 앱</td><td>React</td><td>Spring Boot, JPA, Spring Security</td><td>PostgreSQL, Flyway</td><td>(미배포)</td><td>1인 전부 · 개발 중</td></tr>
     <tr><td class="k">QTPot</td><td>React, TypeScript, Vite, PWA</td><td>Java 17, Spring Boot, JPA, Spring Security(JWT)</td><td>MySQL (Docker Compose)</td><td>EC2, S3, nginx, GitHub Actions, FCM</td><td>1인 전부 · 운영 중</td></tr>
-    <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>GCP Cloud Run ×3, Cloud SQL, Secret Manager, GitHub Actions</td><td>백엔드·AI·인프라 (2인 팀, 50:50)</td></tr>
+    <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>실행 환경: GCP Cloud Run ×3, Cloud SQL, Secret Manager, GitHub Actions</td><td>백엔드·AI (2인 팀, 50:50)</td></tr>
     <tr><td class="k">SyncAI</td><td>Next.js</td><td>FastAPI, MCP, Composio</td><td>PostgreSQL, Alembic</td><td>Docker, Fly.io</td><td>1인 전부 · 배포, 미출시</td></tr>
     <tr><td class="k">FireSpot</td><td>React (79커밋)</td><td>인프라·CI/CD (21커밋)</td><td>PostgreSQL, Redis(팀)</td><td>CI/CD</td><td>프런트엔드 전담 (4인 팀)</td></tr>
     <tr><td class="k">학사 AI 에이전트</td><td>— (팀원)</td><td>FastAPI, 규칙 엔진, pytest</td><td>— (Mock 데이터)</td><td>—</td><td>백엔드 규칙 엔진 (4인 팀)</td></tr>
@@ -229,11 +229,11 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 </div></section>
 
 <section id="capd" class="alt"><div class="wrap">
-  <h2><small>팀 프로젝트 · 2인 팀 · 2026.04 ~ 06</small>CAPD — 백엔드·AI·인프라 담당</h2>
+  <h2><small>팀 프로젝트 · 2인 팀 · 2026.04 ~ 06</small>CAPD — 백엔드·AI 담당</h2>
   <p class="sub">서경 SW아카데미 사업단 「대학·기업협력형 아카데미」 산학과제. 복막투석 환자의 일일 기록을 의료진이 검토하고 AI가 후속 질문을 돕는 시스템입니다.</p>
   <div class="callout"><b>역할 분담 (공식 기여도 50:50)</b><br>
   팀원: 프런트엔드(React + Vite 전체 UI), DB 스키마, UI/UX 설계<br>
-  본인: 백엔드(FastAPI REST API 전체), AI 파이프라인, GCP 인프라(Cloud Run 3개·Cloud SQL·Secret Manager·CI/CD), 테스트 자동화</div>
+  본인: 백엔드(FastAPI REST API 전체), AI 파이프라인, 테스트 자동화</div>
   <ul>
     <li><b>LLM에 맡길 일을 나눈 설계:</b> LLM이 수치를 직접 계산하면 그럴듯하지만 틀린 값을 낼 수 있다고 보고, 설계 단계부터 계산은 Python이, 임상 해석은 Gemini가 맡도록 나누고 의학 가이드라인 RAG(1,012청크, pgvector)를 붙였습니다.</li>
     <li><b>폴링 → SSE:</b> AI 질문 생성 시간과 화면의 확인 주기가 맞지 않아, 서버가 결과를 바로 보내는 SSE 스트리밍으로 바꾸고 팀원과 응답 형식을 다시 맞췄습니다.</li>
@@ -271,7 +271,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
   <p class="sub">처음 쓰는 기술도 학습에서 멈추지 않고, 실제로 돌아가는 서비스로 만들며 익혔습니다.</p>
   <div class="grid3">
     <div class="card"><h4>Spring Boot</h4>JOYHILL과 QTPot을 만들며 JPA, Spring Security, 스케줄러, 외부 API 연동까지 실제 운영 환경에서 익혔습니다.</div>
-    <div class="card"><h4>FastAPI · GCP</h4>CAPD에서 FastAPI와 GCP Cloud Run으로 10주 안에 서비스 3개를 배포했습니다.</div>
+    <div class="card"><h4>FastAPI · GCP</h4>CAPD에서 FastAPI로 백엔드를 개발했고, 서비스는 GCP Cloud Run에서 실행했습니다.</div>
     <div class="card"><h4>MCP · 에이전트</h4>SyncAI에서 멀티에이전트 구조와 MCP 연결을 직접 설계하고 배포까지 했습니다.</div>
   </div>
 </div></section>
