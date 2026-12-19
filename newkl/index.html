@@ -150,7 +150,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     <tr><td class="k">오픈소스 기반 RAG 서비스 개발</td><td>CAPD에서 의학 가이드라인 1,012개 조각을 pgvector로 검색 (<a href="#capd">아래</a>)</td><td class="st-ok">해 봄</td></tr>
     <tr><td class="k">코딩 AI 개발 프레임</td><td>저장소별 작업 규칙 문서(CLAUDE.md), 테스트, PR, 자동 배포로 이어지는 순서로 작업 (<a href="#ai">아래</a>)</td><td class="st-ok">해 봄</td></tr>
     <tr><td class="k">1인 AI 프로덕트 수행</td><td>SyncAI를 혼자 만들어 Fly.io에 배포. 시장 출시와 사용자 확보는 못 함 (<a href="#syncai">아래</a>)</td><td class="st-part">배포까지</td></tr>
-    <tr><td class="k">토큰 효율화</td><td>전후를 비교해 측정한 사례는 아직 없음. 호출별 비용 기록부터 시작할 계획</td><td class="st-no">배울 것</td></tr>
+    <tr><td class="k">토큰 효율화</td><td>SyncAI에서 계획 AI와 실행 AI를 나누고, AI에 다시 보내는 대화와 도구 결과를 줄임. 줄어든 양은 재지 않음 (<a href="#syncai">아래</a>)</td><td class="st-part">구현·미측정</td></tr>
     <tr><td class="k">파인튜닝 · LMS · 전자정부 표준프레임워크 · 화상강의</td><td>아직 다뤄 보지 않음. 전자정부 표준프레임워크의 바탕인 Spring은 두 서비스에서 사용 중</td><td class="st-no">배울 것</td></tr>
     <tr><td class="k">상업 프로덕트 출시</td><td>돈을 받고 파는 제품을 출시한 경험은 없음</td><td class="st-no">없음</td></tr>
   </table></div>
@@ -251,6 +251,13 @@ body{word-break:keep-all;overflow-wrap:break-word}
     <div class="card"><h4>만든 이유</h4><p>학교 팀 프로젝트에서 같은 말을 서로 다르게 이해하고, API 명세가 어긋나 코드를 합칠 때 충돌하는 일이 반복됐습니다. 계획을 한곳에서 세우고 실행을 나누면 줄일 수 있다고 봤습니다.</p></div>
     <div class="card"><h4>출시하지 못한 이유</h4><p>Fly.io에 배포했지만 사용자는 없었습니다. 시장을 충분히 검증하지 못했고 함께할 사람도 구하지 못해 멈췄습니다.</p></div>
   </div>
+  <h3>토큰을 줄이려고 넣은 구조</h3>
+  <div class="grid3">
+    <div class="card"><h4>1. 계획과 실행 분리</h4><p>요청을 파악해 작업 지시로 정리하는 AI와 도구를 반복해서 부르는 AI를 나눴습니다. 계획 AI는 최근 대화 5개만 읽습니다.</p></div>
+    <div class="card"><h4>2. 도구 결과 길이 제한</h4><p>실행 AI에 넣는 결과를 파일은 2,000자, 폴더 목록은 800자, 검색은 1,000자까지로 자르고 생략한 글자 수를 적어 줍니다.</p></div>
+    <div class="card"><h4>3. 지난 결과 비우기</h4><p>도구를 여러 번 부르는 작업에서는 최근 두 번의 결과만 남기고, 그 전 결과는 「완료」 표시로 바꿔 다시 보내지 않습니다.</p></div>
+  </div>
+  <p class="note">적용 전후의 토큰 사용량은 재지 않았습니다.</p>
   <figure style="max-width:820px;margin:20px auto"><img src="../assets/syncai_chat.jpg" alt="SyncAI 채팅 화면"><figcaption>채팅 화면</figcaption></figure>
 </div></section>
 
