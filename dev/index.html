@@ -131,7 +131,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <tr><td class="k">JOYHILL</td><td>React, Vite, Tailwind</td><td>Spring Boot, JPA, Spring Security(JWT)</td><td>PostgreSQL</td><td>EC2, S3, nginx, GitHub Actions</td><td>1인 전부 · 운영 중</td></tr>
     <tr><td class="k">JOYHILL 전교인 앱</td><td>React</td><td>Spring Boot, JPA, Spring Security</td><td>PostgreSQL, Flyway</td><td>(미배포)</td><td>1인 전부 · 개발 중</td></tr>
     <tr><td class="k">QTPot</td><td>React(JavaScript), Vite, PWA</td><td>Java 17, Spring Boot, JPA, Spring Security(JWT)</td><td>MySQL (Docker Compose)</td><td>EC2, S3, nginx, GitHub Actions, FCM</td><td>1인 전부 · 운영 중</td></tr>
-    <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>실행 환경: GCP Cloud Run ×3, Cloud SQL, Secret Manager, GitHub Actions</td><td>백엔드·AI (2인 팀, 50:50)</td></tr>
+    <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>실행 환경: GCP Cloud Run</td><td>백엔드·AI (2인 팀, 50:50)</td></tr>
     <tr><td class="k">SyncAI</td><td>Next.js(TypeScript)</td><td>FastAPI, MCP, Composio</td><td>PostgreSQL, Alembic</td><td>Docker, Fly.io</td><td>1인 전부 · 배포, 미출시</td></tr>
     <tr><td class="k">FireSpot</td><td>React (79커밋)</td><td>인프라·CI/CD (21커밋)</td><td>PostgreSQL, Redis(팀)</td><td>CI/CD</td><td>프런트엔드 전담 (4인 팀)</td></tr>
     <tr><td class="k">학사 AI 에이전트</td><td>— (팀원)</td><td>FastAPI, 규칙 엔진, pytest</td><td>— (Mock 데이터)</td><td>—</td><td>백엔드 규칙 엔진 (4인 팀)</td></tr>
@@ -235,13 +235,13 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
   팀원: 프런트엔드(React + Vite 전체 UI), DB 스키마, UI/UX 설계<br>
   본인: 백엔드(FastAPI REST API 전체), AI 파이프라인, 테스트 자동화</div>
   <ul>
-    <li><b>LLM에 맡길 일을 나눈 설계:</b> LLM이 수치를 직접 계산하면 그럴듯하지만 틀린 값을 낼 수 있다고 보고, 설계 단계부터 계산은 Python이, 임상 해석은 Gemini가 맡도록 나누고 의학 가이드라인 RAG(1,012청크, pgvector)를 붙였습니다.</li>
+    <li><b>LLM에 맡길 일을 나눈 설계:</b> LLM이 수치를 직접 계산하면 그럴듯하지만 틀린 값을 낼 수 있다고 보고, 설계 단계부터 계산은 Python이, 임상 해석은 Gemini가 맡도록 나누고 진료 가이드라인·건강 정보 RAG(1,012개 조각, pgvector)를 붙였습니다.</li>
     <li><b>폴링 → SSE:</b> AI 질문 생성 시간과 화면의 확인 주기가 맞지 않아, 서버가 결과를 바로 보내는 SSE 스트리밍으로 바꾸고 팀원과 응답 형식을 다시 맞췄습니다.</li>
     <li>10주간 기능 80건 이상 구현</li>
   </ul>
   <div class="grid2">
     <figure><img src="../assets/capd_architecture.png" alt="CAPD 시스템 구조"><figcaption>시스템 구조 — Frontend(팀원) / Backend·AI(본인)</figcaption></figure>
-    <figure><img src="../assets/capd_infra.png" alt="CAPD 인프라"><figcaption>GCP 인프라 구성</figcaption></figure>
+    <figure><img src="../assets/capd_infra.png" alt="CAPD 인프라"><figcaption>CAPD 실행 환경(GCP)</figcaption></figure>
   </div>
 </div></section>
 

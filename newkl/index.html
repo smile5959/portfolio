@@ -147,7 +147,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     <tr><th style="width:30%">공고 내용</th><th>제 경험</th><th style="width:11%">상태</th></tr>
     <tr><td class="k">기획·디자인·개발·배포·운영을 한 사람이</td><td>JOYHILL과 QTPot의 기획, 화면, 개발, 배포, 운영을 혼자 맡음 (<a href="#joyhill">JOYHILL</a>, <a href="#qtpot">QTPot</a>)</td><td class="st-ok">해 봄</td></tr>
     <tr><td class="k">에듀테크 서비스 기획</td><td>Readle의 문제 정의, 자료 조사, 사업 모델, 발표 담당. 개발은 팀원이 맡음 (<a href="#readle">아래</a>)</td><td class="st-ok">기획해 봄</td></tr>
-    <tr><td class="k">오픈소스 기반 RAG 서비스 개발</td><td>CAPD에서 의학 가이드라인 1,012개 조각을 pgvector로 검색 (<a href="#capd">아래</a>)</td><td class="st-ok">해 봄</td></tr>
+    <tr><td class="k">오픈소스 기반 RAG 서비스 개발</td><td>CAPD에서 진료 가이드라인·건강 정보 1,012개 조각을 pgvector로 검색 (<a href="#capd">아래</a>)</td><td class="st-ok">해 봄</td></tr>
     <tr><td class="k">코딩 AI 개발 프레임</td><td>저장소별 작업 규칙 문서(CLAUDE.md), 테스트, PR, 자동 배포로 이어지는 순서로 작업 (<a href="#ai">아래</a>)</td><td class="st-ok">해 봄</td></tr>
     <tr><td class="k">1인 AI 프로덕트 수행</td><td>SyncAI를 혼자 만들어 Fly.io에 배포. 시장 출시와 사용자 확보는 못 함 (<a href="#syncai">아래</a>)</td><td class="st-part">배포까지</td></tr>
     <tr><td class="k">토큰 효율화</td><td>SyncAI에서 계획 AI와 실행 AI를 나누고, AI에 다시 보내는 대화와 도구 결과를 줄임. 줄어든 양은 재지 않음 (<a href="#syncai">아래</a>)</td><td class="st-part">구현·미측정</td></tr>
@@ -215,7 +215,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     <div class="node">의료진 검토</div>
   </div>
   <div class="grid2">
-    <div class="card"><h4>계산과 해석을 나눈 이유</h4><p>LLM이 수치를 직접 계산하면 그럴듯하지만 틀린 값을 낼 수 있습니다. 계산은 Python 코드에 맡기고, Gemini는 계산 결과와 찾아온 가이드라인(1,012개 조각)을 근거로 해석하게 했습니다.</p></div>
+    <div class="card"><h4>계산과 해석을 나눈 이유</h4><p>LLM이 수치를 직접 계산하면 그럴듯하지만 틀린 값을 낼 수 있습니다. 계산은 Python 코드에 맡기고, Gemini는 계산 결과와 찾아온 진료 가이드라인·건강 정보(1,012개 조각)를 근거로 해석하게 했습니다.</p></div>
     <div class="card"><h4>매일 도는 자동 점검</h4><p>매일 테스트 환자 14명의 기록을 만들어 AI 응답까지 자동으로 점검했습니다.</p></div>
   </div>
   <figure><img src="../assets/capd_architecture.png" alt="CAPD 시스템 구조"><figcaption>시스템 구조. 프런트엔드는 팀원, 백엔드와 AI는 제가 맡았습니다</figcaption></figure>
