@@ -158,12 +158,12 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <section id="joyhill"><div class="wrap">
   <h2><small>1인 기획·제작·운영</small>JOYHILL: 느리고 틀리던 출석 기록을 웹 서비스로</h2>
-  <p class="sub">교회 청년부 출석·조직 관리 · 2026.03 ~ 운영 중 · React, Spring Boot, PostgreSQL, AWS</p>
+  <p class="sub">교회 청년부 출석·조직 관리 · 2026.03 ~ 현재 · React, Spring Boot, PostgreSQL, AWS</p>
   <div class="case">
     <div class="pps">
       <b class="pb">문제</b><div><p>앱시트에서 출석을 체크하면 스크립트가 구글시트로 옮겨 적었습니다. 반영이 너무 오래 걸렸고, 도중에 화면을 나가면 저장이 안 되거나 이상한 값이 들어가기도 했습니다. 운영진 5~6명이 계정 하나를 같이 써서 로그인 문제도 반복됐습니다.</p></div>
       <b>기획·화면</b><div><p>사람마다 계정을 주고 리더, 마을장, 교역자, 관리자가 보는 화면을 나눴습니다. 출석은 DB에 바로 저장됩니다. 역할마다 쓰는 기능이 달라 10쪽짜리 역할별 가이드를 만들어 배포할 때 나눠 드렸습니다.</p></div>
-      <b>배포</b><div><p>첫 커밋 2주 만에 실제 출석 데이터로 운영을 시작했습니다. PR을 병합하면 GitHub Actions가 AWS에 자동으로 배포하고, DB는 서버와 S3에 이중으로 백업합니다.</p></div>
+      <b>배포</b><div><p>첫 커밋 2주 만에 실제 출석 데이터를 연결해 배포했고, 5월부터 운영하고 있습니다. PR을 병합하면 GitHub Actions가 AWS에 자동으로 배포하고, DB는 서버와 S3에 이중으로 백업합니다.</p></div>
       <b class="rs">운영</b><div><p>2026년 12월 3일까지 PR 100개를 병합했고, 바뀐 내용은 앱 안 업데이트 소식으로 40번 알렸습니다. 앱을 본 장년층의 요청으로 교인 약 1,000명용 앱도 따로 만들고 있습니다(출시 전).</p></div>
     </div>
   </div>
@@ -223,7 +223,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 
 <section id="qtpot" class="alt"><div class="wrap">
   <h2><small>1인 기획·제작·운영</small>QTPot: 대화방 사진을 세던 인증을 앱으로</h2>
-  <p class="sub">묵상(QT) 인증 관리 · 2026.02 ~ 운영 중 · React(TypeScript, PWA), Spring Boot, MySQL, AWS</p>
+  <p class="sub">묵상(QT) 인증 관리 · 2026.02 ~ 운영 중 · React(PWA), Spring Boot, MySQL, AWS</p>
   <div class="case">
     <div class="pps">
       <b class="pb">문제</b><div><p>단체 대화방에 인증 사진이 올라오면 관리자가 누가 했는지 하나씩 세야 했습니다.</p></div>
