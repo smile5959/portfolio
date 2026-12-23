@@ -130,9 +130,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
     <tr><th>프로젝트</th><th>프런트엔드</th><th>백엔드</th><th>DB</th><th>인프라</th><th>담당</th></tr>
     <tr><td class="k">JOYHILL</td><td>React, Vite, Tailwind</td><td>Spring Boot, JPA, Spring Security(JWT)</td><td>PostgreSQL</td><td>EC2, S3, nginx, GitHub Actions</td><td>1인 전부 · 운영 중</td></tr>
     <tr><td class="k">JOYHILL 전교인 앱</td><td>React</td><td>Spring Boot, JPA, Spring Security</td><td>PostgreSQL, Flyway</td><td>(미배포)</td><td>1인 전부 · 개발 중</td></tr>
-    <tr><td class="k">QTPot</td><td>React, TypeScript, Vite, PWA</td><td>Java 17, Spring Boot, JPA, Spring Security(JWT)</td><td>MySQL (Docker Compose)</td><td>EC2, S3, nginx, GitHub Actions, FCM</td><td>1인 전부 · 운영 중</td></tr>
+    <tr><td class="k">QTPot</td><td>React(JavaScript), Vite, PWA</td><td>Java 17, Spring Boot, JPA, Spring Security(JWT)</td><td>MySQL (Docker Compose)</td><td>EC2, S3, nginx, GitHub Actions, FCM</td><td>1인 전부 · 운영 중</td></tr>
     <tr><td class="k">CAPD</td><td>— (팀원)</td><td>FastAPI, SQLAlchemy, JWT</td><td>PostgreSQL + pgvector</td><td>실행 환경: GCP Cloud Run ×3, Cloud SQL, Secret Manager, GitHub Actions</td><td>백엔드·AI (2인 팀, 50:50)</td></tr>
-    <tr><td class="k">SyncAI</td><td>Next.js</td><td>FastAPI, MCP, Composio</td><td>PostgreSQL, Alembic</td><td>Docker, Fly.io</td><td>1인 전부 · 배포, 미출시</td></tr>
+    <tr><td class="k">SyncAI</td><td>Next.js(TypeScript)</td><td>FastAPI, MCP, Composio</td><td>PostgreSQL, Alembic</td><td>Docker, Fly.io</td><td>1인 전부 · 배포, 미출시</td></tr>
     <tr><td class="k">FireSpot</td><td>React (79커밋)</td><td>인프라·CI/CD (21커밋)</td><td>PostgreSQL, Redis(팀)</td><td>CI/CD</td><td>프런트엔드 전담 (4인 팀)</td></tr>
     <tr><td class="k">학사 AI 에이전트</td><td>— (팀원)</td><td>FastAPI, 규칙 엔진, pytest</td><td>— (Mock 데이터)</td><td>—</td><td>백엔드 규칙 엔진 (4인 팀)</td></tr>
     <tr><td class="k">maru (IoT)</td><td>Next.js</td><td>MQTT 브로커(Node.js) · ESP32(Arduino)</td><td>—</td><td>AWS EC2, GitHub Actions</td><td>1인 전부 · 3일</td></tr>
@@ -140,8 +140,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 </div></section>
 
 <section id="joyhill" class="alt"><div class="wrap">
-  <h2><small>대표 프로젝트 ① · 1인 풀스택 · 2026.03 ~ 운영 중</small>JOYHILL — 교회 청년부 출석·커뮤니티 웹앱</h2>
-  <p class="sub">앱시트에서 출석을 체크하면 스크립트가 구글시트로 반영하는 데 너무 오래 걸렸고, 반영 중간에 나가면 저장이 안 되거나 이상한 값이 저장되기도 했습니다. 그래서 자체 DB 기반 웹 서비스로 옮겼습니다. 화면 설계부터 API·DB·배포·운영까지 혼자 했습니다. 첫 커밋 2주 만에 실제 출석 데이터로 운영을 시작했고, 지금까지 업데이트를 33회 배포했습니다. 운영하면서 예배 유튜브 라이브 링크를 손으로 올리던 일(주 13회)도 자동 등록으로 바꿨습니다.</p>
+  <h2><small>대표 프로젝트 ① · 1인 풀스택 · 2026.03 ~ 현재</small>JOYHILL — 교회 청년부 출석·커뮤니티 웹앱</h2>
+  <p class="sub">앱시트에서 출석을 체크하면 스크립트가 구글시트로 반영하는 데 너무 오래 걸렸고, 반영 중간에 나가면 저장이 안 되거나 이상한 값이 저장되기도 했습니다. 그래서 자체 DB 기반 웹 서비스로 옮겼습니다. 화면 설계부터 API·DB·배포·운영까지 혼자 했습니다. 첫 커밋 2주 만에 실제 출석 데이터를 연결해 배포했고, 5월부터 운영하고 있습니다. 바뀐 내용은 앱 안 업데이트 소식으로 40번 알렸습니다. 운영하면서 예배 유튜브 라이브 링크를 손으로 올리던 일(주 13회)도 자동 등록으로 바꿨습니다.</p>
   <div class="flow">
     <div class="node">React SPA<br><small>Vite · Tailwind</small></div><span class="arr">→</span>
     <div class="node">nginx<br><small>EC2</small></div><span class="arr">→</span>
@@ -211,7 +211,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
   <h2><small>대표 프로젝트 ③ · 1인 풀스택 · 2026.02 ~ 운영 중</small>QTPot — QT 인증 관리 앱</h2>
   <p class="sub">카카오톡에 사진을 올리고 관리자가 개수를 세던 인증 방식을 앱으로 옮겼습니다. 가입 46명 중 32명이 인증했고 누적 인증은 956회입니다.</p>
   <div class="flow">
-    <div class="node">React + TypeScript<br><small>PWA</small></div><span class="arr">→</span>
+    <div class="node">React (JavaScript)<br><small>PWA</small></div><span class="arr">→</span>
     <div class="node">nginx <code>/api/</code> 프록시<br><small>EC2</small></div><span class="arr">→</span>
     <div class="node hl">Spring Boot (Java 17)<br><small>JPA · Security · JWT</small></div><span class="arr">→</span>
     <div class="node">MySQL</div><span class="arr">+</span>
@@ -248,9 +248,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;bac
 <section id="etc"><div class="wrap">
   <h2><small>그 외 프로젝트</small>학사 AI 에이전트 · maru · SyncAI · FireSpot · Readle</h2>
   <div class="grid3">
-    <div class="card"><h4>학사 AI 에이전트 <span class="tag">4인 팀 · 2026.11~12</span></h4>NLP 수업 팀 프로젝트. GPT는 어떤 기능을 부를지만 고르고, 자격 판정은 규칙 엔진이 하며, DB를 바꾸는 신청은 사용자가 승인한 뒤에 실행됩니다. 저는 백엔드 규칙 엔진을 맡아 장학금 16종·휴복학·열람실의 자격 판정과 신청·취소를 Claude Code로 구현했습니다. 팀원이 정리한 규칙 파일을 읽어 판정하게 했고, 기능마다 통합 테스트로 확인했습니다(PR 10개). <a href="https://github.com/NLP-01/campus-ai-agent" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="card"><h4>학사 AI 에이전트 <span class="tag">4인 팀 · 2026.11~12</span></h4>NLP 수업 팀 프로젝트. GPT는 어떤 기능을 부를지만 고르고, 자격 판정은 규칙 엔진이 하며, DB를 바꾸는 신청은 사용자가 승인한 뒤에 실행됩니다. 저는 백엔드 규칙 엔진을 맡아 장학금 16종의 자격 판정과 면학장학금·휴학·복학의 신청·취소, 열람실 좌석 발급·반납을 Claude Code로 구현했습니다. 팀원이 정리한 규칙 파일을 읽어 판정하게 했고, 기능마다 통합 테스트로 확인했습니다(PR 10개). <a href="https://github.com/NLP-01/campus-ai-agent" target="_blank" rel="noopener">GitHub</a></div>
     <div class="card"><h4>maru · IoT <span class="tag">1인 · 2026.03 (3일)</span></h4>학교에서 배우지 않은 IoT를 해 보려고, 웹 버튼으로 실제 조명(LED) 2개를 켜고 끄고 밝기를 조절하는 시스템을 만들었습니다. Claude Code와 함께 부품과 회로를 정하고 ESP32·LED·저항을 브레드보드에 직접 조립했습니다. AWS EC2에 MQTT 브로커를 띄워 웹 → 브로커 → ESP32로 명령을 보내고, 기기가 실제로 바뀐 뒤 보내는 상태 값으로 화면을 맞췄습니다.</div>
-    <div class="card"><h4>SyncAI <span class="tag">1인 · 2026.05~10</span></h4>계획(Supervisor)과 실행(Worker) 에이전트를 나눈 AI 협업 도구. MCP로 서버와 로컬 PC를 연결해 채팅 명령으로 로컬 파일을 수정하고, 민감한 작업은 사용자 승인을 거치게 했습니다. 커밋 321개, Fly.io 배포까지 했지만 시장 출시와 사용자 확보는 하지 못했습니다.</div>
+    <div class="card"><h4>SyncAI <span class="tag">1인 · 2026.05~10</span></h4>계획(Supervisor)과 실행(Worker) 에이전트를 나눈 AI 협업 도구. MCP로 서버와 로컬 PC를 연결해 채팅 명령으로 로컬 파일을 수정하고, 기본 설정에서는 민감한 작업을 사용자 승인 후 실행하게 했습니다. 커밋 321개, Fly.io 배포까지 했지만 시장 출시와 사용자 확보는 하지 못했습니다.</div>
     <div class="card"><h4>FireSpot <span class="tag">4인 팀 · 2026.03~04</span></h4>프런트엔드 전담(79커밋): 카카오맵 연동, 카테고리 필터, 반응형, 구글·카카오 소셜 로그인과 JWT 자동 로그인. 백엔드 CI/CD·CORS 설정(21커밋). 핵심 알고리즘은 팀원이 설계했습니다.</div>
     <div class="card"><h4>Readle <span class="tag">6인 팀 PO · 대상</span></h4>교내 해커톤(2026 SKTHON·GovTech) 대상. 학생 문해력 학습 서비스를 기획하고 문제정의·사업모델·발표를 맡았습니다. 개발 직무에서는 요구사항을 정리하고 설명하는 역량의 근거입니다.</div>
   </div>
